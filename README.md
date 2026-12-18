@@ -2,9 +2,7 @@
 
 - Dell-Inspiron-7590
 - macOS Sequoia 15.8.3 (24H241)
-- 1401 v3.0.0
-
-![1401_app](./IMG/1401.png)
+- 1401 v3.4.1
 
 ## Hardware Support
 
